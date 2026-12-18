@@ -2,7 +2,16 @@
 
 namespace Session04_OOP
 {
-    public class Shipment
+    #region Part02 Q1 
+
+    // Change the Shipment class into an abstract class.
+    // It should still contain, with all validation rules kept:
+    // TrackingCode : string
+    // Description  : string
+    // Weight       : decimal
+    // DeliveryFee  : decimal
+    // Destination  : DeliveryAddress
+    public abstract class Shipment
     {
         #region Fields
 
@@ -154,4 +163,5 @@ namespace Session04_OOP
 
         #endregion
     }
+    #endregion
 }
