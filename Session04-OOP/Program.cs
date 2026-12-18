@@ -20,6 +20,31 @@
             // It also makes the code easier to use,maintain, and extend.
 
             #endregion
+
+            #region Part01 Q2 
+
+            // a) What is the difference between an Abstract Class and an Interface?
+
+            // Answer:
+            // abstract class can contain fields, constructors, abstract members, and implemented members.
+            // interface defines a contract that implementing classes must follow.
+            // interface cannot contain instance field or instance constructors.
+
+
+            // b) When would you choose an Interface instead of an Abstract Class?
+
+            // Answer:
+            // I would choose an interface when different classes need to share a common behavior
+            // without sharing the same base class.
+
+
+            // c) Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
+
+            // Answer:
+            // No, a class in C# can inherit from only one base class.
+            // Yes, a class can implement multiple interfaces.
+
+            #endregion
         }
     }
 }
