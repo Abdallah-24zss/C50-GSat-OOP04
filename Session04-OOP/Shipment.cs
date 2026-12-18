@@ -84,15 +84,6 @@ namespace Session04_OOP
         public DeliveryAddress Destination { get; set; }
 
 
-        // Base cost calculation shared by all shipment types :
-        public virtual decimal EstimatedCost
-        {
-            get
-            {
-                return DeliveryFee + (Weight * 5);
-            }
-        }
-
         #endregion
 
         #region Constructors
@@ -138,14 +129,23 @@ namespace Session04_OOP
             Console.WriteLine($"Destination: {Destination.GetFullAddress()}");
         }
 
-        public virtual void PrintShipment()
-        {
-            PrintBasicDetails();
-            Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
-        }
-
         #endregion
 
+
+        #region Part02 Q2
+
+        // Inside Shipment, add:
+        // Abstract Property: decimal EstimatedCost
+        // Abstract Method: void PrintShipment()
+
+        // Each shipment type calculates its own estimated cost.
+        // Each shipment type prints its own information.
+
+        public abstract decimal EstimatedCost { get; }
+
+        public abstract void PrintShipment();
+
+        #endregion
         #region Assignment03 Q1 - Method Overloading
 
         public void UpdateWeight(decimal newWeight)
