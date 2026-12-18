@@ -41,14 +41,6 @@ namespace Session04_OOP
             }
         }
 
-        public override decimal EstimatedCost
-        {
-            get
-            {
-                return base.EstimatedCost + CustomsFee;
-            }
-        }
-
         #endregion
 
         #region Constructor
@@ -66,7 +58,17 @@ namespace Session04_OOP
 
         #endregion
 
-        #region Methods
+        #region Part02 Q3
+
+        // Override EstimatedCost and PrintShipment for InternationalShipment :
+
+        public override decimal EstimatedCost
+        {
+            get
+            {
+                return DeliveryFee + (Weight * 5) + CustomsFee;
+            }
+        }
 
         public override void PrintShipment()
         {
@@ -80,8 +82,8 @@ namespace Session04_OOP
 
             Console.WriteLine("--------------------------------");
         }
-        #endregion
 
+        #endregion
 
         #region Part02 - Q9 - Sealed Method
 

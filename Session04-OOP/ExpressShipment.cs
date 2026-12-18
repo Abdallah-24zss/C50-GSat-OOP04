@@ -26,14 +26,6 @@ namespace Session04_OOP
             }
         }
 
-        // Overrides the base cost to include the extra fee :
-        public override decimal EstimatedCost
-        {
-            get
-            {
-                return base.EstimatedCost + ExtraFee;
-            }
-        }
 
         #endregion
 
@@ -51,7 +43,18 @@ namespace Session04_OOP
 
         #endregion
 
-        #region Methods
+
+        #region Part02 Q3
+
+        // Override EstimatedCost and PrintShipment for ExpressShipment :
+
+        public override decimal EstimatedCost
+        {
+            get
+            {
+                return DeliveryFee + (Weight * 5) + ExtraFee;
+            }
+        }
 
         public override void PrintShipment()
         {
@@ -66,5 +69,6 @@ namespace Session04_OOP
         }
 
         #endregion
+
     }
 }

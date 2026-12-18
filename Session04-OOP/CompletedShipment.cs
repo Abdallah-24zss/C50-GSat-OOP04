@@ -11,8 +11,31 @@
             : base(trackingCode, description, weight, deliveryFee, destination)
         {
         }
+        #endregion
+
+        #region Part02 Q3
+
+        // Implement inherited abstract members :
+
+        public override decimal EstimatedCost
+        {
+            get
+            {
+                return DeliveryFee + (Weight * 5);
+            }
+        }
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("\nCompleted Shipment");
+
+            PrintBasicDetails();
+
+            Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
+        }
 
         #endregion
+       
     }
 
     #endregion

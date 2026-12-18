@@ -5,7 +5,7 @@ namespace Session04_OOP
     public class StandardShipment : Shipment
     {
 
-        // Uses the inherited EstimatedCost without overriding it :
+       
         #region Constructor
 
         public StandardShipment(string trackingCode,
@@ -18,12 +18,27 @@ namespace Session04_OOP
 
         #endregion
 
-        #region Methods
+        #region Part02 Q3
+
+        // Override EstimatedCost and PrintShipment
+        // for StandardShipment.
+
+        public override decimal EstimatedCost
+        {
+            get
+            {
+                return DeliveryFee + (Weight * 5);
+            }
+        }
 
         public override void PrintShipment()
         {
             Console.WriteLine("\nStandard Shipment");
-            base.PrintShipment();
+
+            PrintBasicDetails();
+
+            Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
+
             Console.WriteLine("--------------------------------");
         }
 
