@@ -104,7 +104,24 @@ namespace Session04_OOP
                 shipment?.PrintShipment();
             }
         }
-        
+
+        #endregion
+
+        #region Part02 Q7
+
+        // Print tracking statuses using ITrackable interface :
+
+        public void PrintTrackingStatuses()
+        {
+            foreach (var shipment in shipments)
+            {
+                if (shipment is ITrackable trackable)
+                {
+                    Console.WriteLine(trackable.GetTrackingStatus());
+                }
+            }
+        }
+
         #endregion
     }
 }
