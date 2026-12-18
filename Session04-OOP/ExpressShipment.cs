@@ -2,7 +2,7 @@
 
 namespace Session04_OOP
 {
-    public class ExpressShipment : Shipment
+    public class ExpressShipment : Shipment, ITrackable
     {
         #region Fields
 
@@ -66,6 +66,17 @@ namespace Session04_OOP
             Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
 
             Console.WriteLine("--------------------------------");
+        }
+
+        #endregion
+
+        #region Part02 Q4
+
+        // Implement tracking status for ExpressShipment :
+
+        public string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} is Out for Delivery.";
         }
 
         #endregion

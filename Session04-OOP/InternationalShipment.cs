@@ -2,7 +2,7 @@
 
 namespace Session04_OOP
 {
-    public class InternationalShipment : Shipment
+    public class InternationalShipment : Shipment, ITrackable
     {
         #region Fields
 
@@ -93,6 +93,17 @@ namespace Session04_OOP
             Console.WriteLine($"Tracking Code: {TrackingCode}");
             Console.WriteLine($"Destination Country: {DestinationCountry}");
             Console.WriteLine($"Customs Fee: {CustomsFee} EGP");
+        }
+
+        #endregion
+
+        #region Part02 Q4
+
+        // Implement tracking status for InternationalShipment :
+
+        public string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} has been Delivered.";
         }
 
         #endregion

@@ -3,7 +3,7 @@
     #region Part02 - Q8 - Sealed Class
 
     // Prevents further inheritance.
-    public sealed class CompletedShipment : Shipment
+    public sealed class CompletedShipment : Shipment, ITrackable
     {
         #region Constructor
 
@@ -35,8 +35,21 @@
         }
 
         #endregion
-       
-    }
+
+        #region Part02 Q4
+
+        // Implement tracking status for CompletedShipment :
+
+        public string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} has been Delivered.";
+        }
+
+        #endregion
+
 
     #endregion
+    }
+
+
 }

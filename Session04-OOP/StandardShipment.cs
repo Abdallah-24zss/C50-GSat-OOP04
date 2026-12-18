@@ -2,7 +2,7 @@
 
 namespace Session04_OOP
 {
-    public class StandardShipment : Shipment
+    public class StandardShipment : Shipment, ITrackable
     {
 
        
@@ -40,6 +40,17 @@ namespace Session04_OOP
             Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
 
             Console.WriteLine("--------------------------------");
+        }
+
+        #endregion
+
+        #region Part02 Q4
+
+        // Implement tracking status for StandardShipment :
+
+        public string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} is Ready.";
         }
 
         #endregion
