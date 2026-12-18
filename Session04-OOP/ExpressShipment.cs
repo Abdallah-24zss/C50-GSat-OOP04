@@ -2,7 +2,7 @@
 
 namespace Session04_OOP
 {
-    public class ExpressShipment : Shipment, ITrackable
+    public class ExpressShipment : Shipment, ITrackable, IInsurable
     {
         #region Fields
 
@@ -81,5 +81,16 @@ namespace Session04_OOP
 
         #endregion
 
+        #region Part02 Q5
+
+        // Calculate insurance for ExpressShipment :
+
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.08m;
+        }
+
+        #endregion
+
     }
-}
+}   

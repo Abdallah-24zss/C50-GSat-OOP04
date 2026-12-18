@@ -2,7 +2,7 @@
 
 namespace Session04_OOP
 {
-    public class StandardShipment : Shipment, ITrackable
+    public class StandardShipment : Shipment, ITrackable, IInsurable
     {
 
        
@@ -51,6 +51,17 @@ namespace Session04_OOP
         public string GetTrackingStatus()
         {
             return $"Shipment {TrackingCode} is Ready.";
+        }
+
+        #endregion
+
+        #region Part02 Q5
+
+        // Calculate insurance for StandardShipment :
+
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.05m;
         }
 
         #endregion

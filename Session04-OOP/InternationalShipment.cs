@@ -2,7 +2,7 @@
 
 namespace Session04_OOP
 {
-    public class InternationalShipment : Shipment, ITrackable
+    public class InternationalShipment : Shipment, ITrackable, IInsurable
     {
         #region Fields
 
@@ -108,5 +108,15 @@ namespace Session04_OOP
 
         #endregion
 
+        #region Part02 Q5
+
+        // Calculate insurance for InternationalShipment :
+
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.12m;
+        }
+
+        #endregion
     }
 }
